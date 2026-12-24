@@ -223,7 +223,7 @@ Section pointers to Weedbrook refer to the linked author manuscript. They identi
 
 **Central question.** How does high global fidelity constrain the displacement of Gaussian Schmidt squeezings?
 
-**Understanding target.** Combine the partial-transpose spectrum, the dimension-independent matrix estimate, and the relative-overlap formula to obtain $`\|\mathbf a-\mathbf b\|_2^2\le q_\varepsilon`$ when $`F\ge1-\varepsilon`$. Track the factors associated with squared fidelity and the two spectral branches.
+**Understanding target.** Combine the partial-transpose spectrum, the dimension-independent matrix estimate, and the relative-overlap formula to obtain $`\|\mathbf a-\mathbf b\|_2^2\le q_\varepsilon`$ when $`F\ge1-\varepsilon`$. Track the factors associated with squared fidelity and the two spectral branches. For the sharper overlap, turn the partial sums for a covariance sum into a determinant bound. Check that an aligned pair saturates it.
 
 ```math
 q_\varepsilon=\frac12\mathrm{arcosh}^2\!\left(\frac1{1-\varepsilon}\right),
@@ -234,7 +234,7 @@ q_\varepsilon=\frac12\mathrm{arcosh}^2\!\left(\frac1{1-\varepsilon}\right),
 
 **Conceptual connection.** Approximate equality of full quantum states forces closeness of their Gaussian entanglement spectra even when local bases differ.
 
-**Source pointers.** Anchor prerequisites: [II.D.1 and III.A.3][W]. Project theorem: [fidelity and Gaussian entanglement distance](../science/gaussian_geometry.md#5-fidelity-controls-gaussian-entanglement-distance).
+**Source pointers.** Anchor prerequisites: [II.D.1 and III.A.3][W]. Project theorem: [fidelity and Gaussian entanglement distance](../science/gaussian_geometry.md#5-fidelity-controls-gaussian-entanglement-distance) and [sharp product bound](../science/finite.md#the-sharp-gaussian-overlap).
 
 ### M19. Pure branches and componentwise monotonicity
 
@@ -252,13 +252,13 @@ q_\varepsilon=\frac12\mathrm{arcosh}^2\!\left(\frac1{1-\varepsilon}\right),
 
 **Central question.** Why do mixing, postselection, and arbitrarily small positive success probabilities leave the same fidelity obstruction?
 
-**Understanding target.** Combine branchwise squeezing monotonicity with the insertion distance and the pure-state geometric bound to obtain a common ceiling for almost every fine record. Explain why fidelity with a pure reference averages linearly, and why the ceiling survives trace-norm limits at a fixed input and target.
+**Understanding target.** Combine branchwise squeezing monotonicity with the insertion distance and the pure-state geometric bound to obtain a common ceiling for almost every fine record. Explain why fidelity with a pure reference averages linearly, and why the ceiling survives trace-norm limits at a fixed input and target. Show that sorted pairing attains the exact product ceiling and that the nonconstant components of the matching are ladders.
 
 **Dependencies and story role.** Uses M15 and M18–M19. Integrates the geometric and operational ingredients into an all-protocol statement.
 
 **Conceptual connection.** A bound uniform outside a null set of fine records cannot be improved by selecting a rare event of positive probability or forgetting the record.
 
-**Source pointers.** Anchor prerequisites: [III.A.3 and V.A][W]. Project theorem: [uniform fidelity ceiling](../science/converse.md#4-a-uniform-fidelity-ceiling).
+**Source pointers.** Anchor prerequisites: [III.A.3 and V.A][W]. Project theorem: [uniform fidelity ceiling](../science/converse.md#4-a-uniform-fidelity-ceiling) and [optimal matching](../science/finite.md#from-gaussian-instruments-to-sorted-matching).
 
 ### M21. From spectral displacement to charged resources
 
@@ -318,13 +318,13 @@ Here $`T=\sum_j\sinh^2r_j`$ is the target's canonical photon inventory on one si
 
 **Central question.** What happens when using the fewest entangled catalyst modes is the priority?
 
-**Understanding target.** With $`R=\sum_jr_j`$ and $`H=\sum_j\int_0^{r_j}\sinh^2x\,dx`$, explain why uniform squeezing gaps attain $`\varepsilon n\to R^2`$ and why the corresponding smallest photon coefficient is $`2RH`$. Distinguish equality of the asymptotic mode coefficient from exact optimization of the finite integer mode count.
+**Understanding target.** With $`R=\sum_jr_j`$ and $`H=\sum_j\int_0^{r_j}\sinh^2x\,dx`$, explain why uniform squeezing gaps attain $`\varepsilon n\to R^2`$ and why the corresponding smallest photon coefficient is $`2RH`$. For finite mode counts without a photon cap, use convexity to explain why allocating the next gap by the largest gain is optimal. Recover the limiting mode coefficient for one pair from the exact fidelity.
 
 **Dependencies and story role.** Uses M21, M23, and M24. Completes the finite-width end of the contact curve, including its endpoint.
 
 **Conceptual connection.** Additional brightness cannot remove the need to distribute a fixed insertion displacement over enough shared modes.
 
-**Source pointers.** Anchor prerequisites: [II.C.2 and III.A.3][W]. Project proof: [uniform endpoint construction](../science/constructions.md#4-the-minimum-mode-endpoint) and [individual resource minima](../science/tradeoff.md#4-the-two-individual-resource-minima).
+**Source pointers.** Anchor prerequisites: [II.C.2 and III.A.3][W]. Project proof: [finite gap allocation](../science/finite.md#two-useful-special-cases), [uniform endpoint construction](../science/constructions.md#4-the-minimum-mode-endpoint) and [individual resource minima](../science/tradeoff.md#4-the-two-individual-resource-minima).
 
 ### M26. The photon infimum and mode overhead
 
@@ -334,9 +334,9 @@ Here $`T=\sum_j\sinh^2r_j`$ is the target's canonical photon inventory on one si
 
 **Dependencies and story role.** Uses M21–M25. Completes the opposite end of the curve and separates the two individual resource optima.
 
-**Conceptual connection.** Very weak pairs are inexpensive in photons, but occupying enough of them becomes the limiting resource.
+**Conceptual connection.** Adding a sufficiently weak pair can improve fidelity at fixed positive photon inventory. Compare its linear gain in the loss with its quadratic photon cost.
 
-**Source pointers.** Anchor prerequisites: [II.B.1 and II.B.7][W]. Project proof: [photon-limit construction](../science/constructions.md#5-the-minimum-photon-limit), [distinct minima](../science/tradeoff.md#4-the-two-individual-resource-minima), and [arbitrarily slow overhead](../science/tradeoff.md#5-any-divergent-mode-overhead-suffices-for-the-photon-coefficient).
+**Source pointers.** Anchor prerequisites: [II.B.1 and II.B.7][W]. Project proof: [adding a mode](../science/finite.md#what-an-extra-mode-buys), [photon-limit construction](../science/constructions.md#5-the-minimum-photon-limit), [distinct minima](../science/tradeoff.md#4-the-two-individual-resource-minima), and [arbitrarily slow overhead](../science/tradeoff.md#5-any-divergent-mode-overhead-suffices-for-the-photon-coefficient).
 
 ### M27. The complete closed budget region
 
@@ -354,13 +354,13 @@ Here $`T=\sum_j\sinh^2r_j`$ is the target's canonical photon inventory on one si
 
 **Central question.** Why does borrowing several fixed pairs have a quadratic leading cost under joint accuracy?
 
-**Understanding target.** Track the sum over target squeezings in $`A_\lambda`$, the common step across ladders, and the product of their fidelities. For $`k`$ identical pairs, explain $`V_k(u)=k^2V_1(u/k^2)`$. Keep the fixed finite target assumption separate from a limit in which $`k`$ grows.
+**Understanding target.** Track the sum over target squeezings in $`A_\lambda`$, the common step across ladders, and the product of their fidelities. For $`k`$ identical pairs, explain $`V_k(u)=k^2V_1(u/k^2)`$. Keep the fixed finite target assumption separate from a limit in which $`k`$ grows. For targets $`(\log 8,\log 2)`$ and two catalyst pairs, reproduce the unsplit ceiling and the exact split witness under the tighter cap.
 
 **Dependencies and story role.** Uses M15, M21, M23, and M27. Extends the complete resource picture from one elementary pair to a fixed multimode target.
 
 **Conceptual connection.** Additive target contributions become squares of sums because all outputs share one global error allowance.
 
-**Source pointers.** Anchor prerequisites: [II.B.7 and II.D][W]. Project result: [identical and multimode targets](../science/tradeoff.md#6-identical-target-pairs-and-the-single-pair-case) and [weighted insertion](../science/converse.md#5-weighted-finite-resource-inequality).
+**Source pointers.** Anchor prerequisites: [II.B.7 and II.D][W]. Project result: [finite allocation switch](../science/finite.md#an-allocation-switch), [identical and multimode targets](../science/tradeoff.md#6-identical-target-pairs-and-the-single-pair-case) and [weighted insertion](../science/converse.md#5-weighted-finite-resource-inequality).
 
 ### M29. What the resource law means physically
 
@@ -378,13 +378,13 @@ Here $`T=\sum_j\sinh^2r_j`$ is the target's canonical photon inventory on one si
 
 **Central question.** How do the mechanism, universal converse, and attaining families establish the resource law as a whole?
 
-**Understanding target.** Give a connected account from the pure Gaussian borrowing task through spectral insertion, dimension-independent fidelity control, branchwise monotonicity, weighted resource bounds, and passive attainment. Reconcile approximate borrowing with the impossibility of exact finite-resource return, then state the full frontier and its distinct endpoint meanings under the correct assumptions.
+**Understanding target.** Give a connected account from the pure Gaussian borrowing task through spectral insertion, dimension-independent fidelity control, branchwise monotonicity, weighted resource bounds, and passive attainment. Explain why optimizing the best finite approximation still leaves nonzero error. State the fixed-cap program and the small-error frontier with their distinct assumptions and endpoint meanings.
 
 **Dependencies and story role.** Integrates M13–M29 with the operational framework of M12. Completes the narrative phase by joining the proof, construction, optimization, and physical interpretation.
 
 **Conceptual connection.** The same ordered squeezing structure explains both why borrowing becomes possible with growing resources and why its photon and mode costs cannot be jointly reduced beyond the frontier.
 
-**Source pointers.** Anchor foundations: [II.B.7, II.C.1–2, II.D.1, II.E.1–3, and III.A.3][W]. Project synthesis: [scientific overview](../science/README.md), [canonical model and theorems](../science/model.md), [full tradeoff proof](../science/tradeoff.md), and [physical interpretation](../science/interpretation.md).
+**Source pointers.** Anchor foundations: [II.B.7, II.C.1–2, II.D.1, II.E.1–3, and III.A.3][W]. Project synthesis: [scientific overview](../science/README.md), [canonical model and theorems](../science/model.md), [finite optimization](../science/finite.md), [full tradeoff proof](../science/tradeoff.md), and [physical interpretation](../science/interpretation.md).
 
 [W]: https://arxiv.org/pdf/1110.3234v1
 

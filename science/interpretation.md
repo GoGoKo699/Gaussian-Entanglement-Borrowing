@@ -45,7 +45,7 @@ For one target with $`r=1`$, the [asymptotic boundary](tradeoff.md) has the foll
 
 ![Analytical mode and photon budget boundary for a fixed target squeezing r equal to one](../verification/tradeoff.svg)
 
-The shaded region contains achievable asymptotic budgets. At the left endpoint, the fewest modes require a larger photon coefficient. Moving to the right reduces that coefficient toward its infimum. These numbers are limiting coefficients, not exact finite-error resource caps. The finite statements retain $`q_\varepsilon`$, the target-energy term and the mode correction.
+The shaded region contains achievable asymptotic budgets. At the left endpoint, the fewest modes require a larger photon coefficient. Moving to the right reduces that coefficient toward its infimum. These numbers are limiting coefficients. At a fixed accuracy the [finite optimization](finite.md) gives an exact feasibility test. Its [two-target example](finite.md#an-allocation-switch) shows that changing the photon cap can move a whole mode between targets.
 
 The [plot generator](../verification/plot_tradeoff.py) evaluates the analytical integrals; [its data](../verification/tradeoff_curve.json) record the plotted points. This figure is not a fit to a simulation.
 

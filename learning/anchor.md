@@ -188,7 +188,15 @@ F=|\langle r|x\rangle|^2|\langle x|0\rangle|^2
 =\frac{64}{81}.
 ```
 
-The joint infidelity is $`17/81`$, and the purified distance is $`\sqrt{17}/9`$. Each separate squared overlap, or fidelity, is $`8/9`$; reporting either one alone would miss part of the error. This small example is an explicit finite protocol, not an optimality assertion. Many intermediate squeezing levels make each displacement smaller and reduce the joint error.
+The joint infidelity is $`17/81`$, and the purified distance is $`\sqrt{17}/9`$. Each separate squared overlap, or fidelity, is $`8/9`$; reporting either one alone would miss part of the error. This is the best possible score with one catalyst pair at this inventory. The [sharp overlap theorem](../science/finite.md#the-sharp-gaussian-overlap) uses the review's Williamson and partial-transpose tools to bound any Gaussian protocol after refinement into pure branches. For one pair it reduces the loss to
+
+```math
+2\log\cosh(r-x)+2\log\cosh x
+```
+
+over $`0\le x\le r`$ with $`2\sinh^2 x\le P`$. The sum is strictly convex and symmetric about $`r/2`$, and our midpoint fits. To see why a photon cap matters, change the target to $`r=\log 4`$ but keep $`P=1/4`$. The largest feasible $`x`$ is still $`\log\sqrt2`$. The new midpoint would spend $`9/8`$ photons, and the best joint score falls to $`256/729`$.
+
+With two targets, follow each arrow from the desired rank to the corresponding input rank. A target starts a ladder and a vacuum ends it. Count the interior pairs consumed by each ladder in [the allocation switch](../science/finite.md#an-allocation-switch). Which of the two caps permits all the gaps to be equal?
 
 ## From the source to the resource theorem
 
@@ -321,7 +329,7 @@ u=\lim\varepsilon n,\quad v=\lim\varepsilon E,
 \quad\lambda>0.
 ```
 
-The contact curve approaches the minimum-mode endpoint as $`\lambda\to\infty`$; the separate uniform-ladder construction attains that endpoint. As $`\lambda\downarrow0`$, the photon coefficient approaches its infimum while the normalized mode budget diverges. The boundary is proved for fixed finite targets and vanishing infidelity; it is not an exact finite-error optimum.
+The contact curve approaches the minimum-mode endpoint as $`\lambda\to\infty`$; the separate uniform-ladder construction attains that endpoint. As $`\lambda\downarrow0`$, the photon coefficient approaches its infimum while the normalized mode budget diverges. This boundary concerns fixed finite targets and vanishing infidelity. The [finite optimization](../science/finite.md) keeps both caps at their specified values.
 
 ## The resulting physical statement
 

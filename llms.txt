@@ -7,6 +7,7 @@ This project determines the mode and initial-photon costs of approximately borro
 - Scientific story: README.md, science/README.md, science/interpretation.md.
 - Study route: learning/README.md, the single Weedbrook et al. (2012) anchor and convention bridge in learning/anchor.md, then the project-defined M01–M30 map in learning/milestones.md.
 - Assumptions and exact claims: science/model.md.
+- Exact finite caps, the sharp overlap, optimal ladder allocation and the switch with two targets: science/finite.md. See verification/check_finite.py for the small-instance optimizer and independent tests.
 - Fidelity and symplectic geometry: science/gaussian_geometry.md.
 - All-protocol finite converse, branch refinement and postselection: science/converse.md.
 - Explicit catalysts for every requested error: science/constructions.md.
@@ -24,6 +25,6 @@ The minimum mode coefficient is R^2. The photon infimum is 2K^2 and requires eps
 
 The catalyst is pure Gaussian. The target list stays fixed as epsilon tends to zero. Postselection and classical mixtures are covered through a uniform fine-branch bound. Formal unbounded filters are not included without a physical instrument implementation.
 
-The finite inequality is a converse, not a claim of exact finite-error optimality. The frontier theorem uses upper asymptotic budgets and gives separate statements for strict finite caps. Public non-Gaussian comparisons relax both the catalyst and control assumptions.
+At fixed caps, minimize twice the sum of log cosh of all gaps over descending ladders, one per target. Each interior level x costs one pair and 2 sinh^2(x) initial photons. The optimal fidelity equals exp of minus this minimum. The integral inequality in science/converse.md supplies a separate necessary estimate for asymptotic budgets. Public non-Gaussian comparisons relax both the catalyst and control assumptions.
 
 Use the topic files as authoritative proofs. Numerical records verify finite formulas and implementations; they do not substitute for proofs.

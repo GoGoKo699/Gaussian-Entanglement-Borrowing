@@ -393,7 +393,7 @@ must satisfy
 \end{aligned}
 \tag{C23}
 ```
-These are necessary bounds. The [construction chapter](constructions.md) and [tradeoff theorem](tradeoff.md) establish the matching small-error statements. Neither (C12) nor (C1) is asserted to be the exact optimum at finite resources.
+These are necessary bounds. The [construction chapter](constructions.md) and [tradeoff theorem](tradeoff.md) establish the matching small-error statements. The [finite optimization](finite.md) instead retains every gap in a product bound and attains the optimum for the specified caps.
 
 ## 7. Assumptions used by the converse
 

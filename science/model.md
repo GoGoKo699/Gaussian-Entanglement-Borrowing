@@ -21,7 +21,7 @@ The input is $`|C\rangle`$ tensored with local target vacua. For the normalized 
 ```math
 F=\langle C,R|\rho_{\rm out}|C,R\rangle,
 \qquad
-F\ge1-\varepsilon,\qquad 0<\varepsilon<1.
+F\ge1-\varepsilon,\qquad 0\lt \varepsilon\lt 1.
 ```
 
 This is squared fidelity with a pure reference. It controls return of the original catalyst, preparation of the target and their joint decoupling in one criterion. The purified distance from the desired state is exactly $`\sqrt{1-F}`$. For the pure attaining outputs, this also equals the trace distance to the desired state, defined as one half of the trace norm of the difference of the two density operators. For a general mixed output, trace distance and infidelity are distinct error parameters.
@@ -49,6 +49,21 @@ E\ge2\sum_{i=1}^{n}\sinh^2a_i,
 with equality for a centered tensor product of canonical squeezed pairs; see [Gaussian geometry](gaussian_geometry.md). This inequality prevents a local change of Gaussian coordinates from lowering the charged inventory.
 
 Local control work and preparation complexity are not charged by $`E`$. For canonical targets, the attaining protocol uses passive local permutations and conserves the actual initial total photon number. General target frame changes may require active local controls.
+
+## Exact finite fidelity
+
+Fix a cap $`N`$ on the number of entangled catalyst pairs and $`P`$ on initial photons. For each target connect $`r_j`$ to zero by descending levels, using at most $`N`$ interior levels in total. Denote all interior levels by $`x`$ and adjacent gaps by $`d`$, counting multiplicities.
+
+**Finite-budget theorem.** The greatest attainable squared joint fidelity is $`\exp(-L_{\min})`$, where
+
+```math
+\begin{aligned}
+L_{\min}&=\min\sum_d 2\log\cosh d,\\
+&\quad 2\sum_x\sinh^2 x\le P.
+\end{aligned}
+```
+
+The minimum ranges over the allocations and levels just described. The [proof](finite.md) establishes sufficiency of passive permutations in canonical frames, necessity against arbitrary allowed Gaussian instruments and an example where tightening the photon cap forces a different allocation. The following inequality gives a useful direct converse for the small-error analysis.
 
 ## Finite resource inequality
 
@@ -97,7 +112,7 @@ The proof has two distinct inputs. [Gaussian geometry](gaussian_geometry.md) bou
 
 ## Sharp individual costs
 
-Let $`n_{\min}(\varepsilon;\mathbf r)`$ be the smallest feasible number of catalyst Schmidt pairs, with no independent photon cap. Let $`E_{\rm opt}(\varepsilon;\mathbf r)`$ be the infimum of initial photon inventory over all finite-mode catalysts and allowed protocols. The infimum notation does not assume that a finite-mode minimizer exists.
+Let $`n_{\min}(\varepsilon;\mathbf r)`$ be the smallest feasible number of catalyst Schmidt pairs, with no independent photon cap. Let $`E_{\rm opt}(\varepsilon;\mathbf r)`$ be the infimum of initial photon inventory over all finite-mode catalysts and allowed protocols. For required fidelity strictly above the vacuum baseline, [one extra mode](finite.md#what-an-extra-mode-buys) rules out a finite-mode minimizer.
 
 **Theorem 2 (individual optima).** For a fixed target,
 
@@ -166,7 +181,7 @@ H=\sum_{j=1}^{k}\int_0^{r_j}\sinh^2x\,dx.
 
 As $`u\to\infty`$, $`V(u)\downarrow2A_0^2`$. Every finite $`u`$ has strictly larger photon coefficient. The energy-optimal coefficient therefore requires an unbounded normalized mode budget.
 
-[The tradeoff proof](tradeoff.md) establishes the range and monotonicity of the contact parameter, the minimum-mode endpoint, and attainability for the prescribed accuracy. The result is an asymptotic boundary. The finite inequality in Theorem 1 is not asserted to be an exact finite-error resource frontier.
+[The tradeoff proof](tradeoff.md) establishes the range and monotonicity of the contact parameter, the minimum-mode endpoint, and attainability for the prescribed accuracy. The result is an asymptotic boundary. At specified finite caps use the [finite-budget theorem](finite.md) to test feasibility.
 
 ## Scope and reading route
 

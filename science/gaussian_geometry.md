@@ -366,7 +366,7 @@ A nonnegative concave function vanishing at zero is subadditive: applying concav
 ```
 Combine this with (G18) to obtain (G1), and invert the monotone function to obtain (G17). ∎
 
-For $`0<\varepsilon<1`$, it is convenient to define
+For $`0\lt \varepsilon\lt 1`$, it is convenient to define
 ```math
 \begin{aligned}
 q_\varepsilon
@@ -377,7 +377,7 @@ q_\varepsilon
 ```
 Thus squared fidelity at least $`1-\varepsilon`$ implies squared entanglement-vector distance at most $`q_\varepsilon`$.
 
-The leading constant cannot be improved uniformly. Two aligned TMSVs whose squeezings differ by $`h`$ have $`F=\mathrm{sech}^2h`$ and squared entanglement-vector distance $`h^2`$. Their ratio in (G1) tends to one as $`h\to0`$. This is a statement about the small-error constant; (G17) is not asserted to be the exact maximum overlap at every fixed pair of entanglement vectors.
+The leading constant cannot be improved uniformly. Two aligned TMSVs whose squeezings differ by $`h`$ have $`F=\mathrm{sech}^2h`$ and squared entanglement-vector distance $`h^2`$. Their ratio in (G1) tends to one as $`h\to0`$. For the exact overlap at fixed entanglement lists, the [determinant argument](finite.md#the-sharp-gaussian-overlap) retains the individual squeezing gaps.
 
 ## 6. Minimum photon inventory at fixed Gaussian entanglement
 

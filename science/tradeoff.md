@@ -32,7 +32,7 @@ C_\lambda&=\sum_{j=1}^k\int_0^{r_j}
 
 In particular, $`A_0=K`$.
 
-A finite pair $`(u,v)\in[0,\infty)^2`$ is an **attainable asymptotic budget** if there are an $`\varepsilon_0>0`$ and a finite catalyst and protocol for every $`0<\varepsilon<\varepsilon_0`$ such that
+A finite pair $`(u,v)\in[0,\infty)^2`$ is an **attainable asymptotic budget** if there are an $`\varepsilon_0>0`$ and a finite catalyst and protocol for every $`0\lt \varepsilon\lt \varepsilon_0`$ such that
 
 ```math
 \begin{aligned}
@@ -175,7 +175,7 @@ Equality would require $`f^2`$ to be constant almost everywhere. It is strictly 
 
 ```math
 \begin{aligned}
-u_\lambda'<0.
+u_\lambda'\lt 0.
 \end{aligned}
 \tag{10}
 ```
@@ -305,7 +305,7 @@ If $`u\lt R^2`$, then $`A_\lambda\ge\sqrt\lambda R`$ implies
 $`A_\lambda^2-\lambda u\ge\lambda(R^2-u)`$.
 The supremum in (3) is infinite. This excludes all finite budgets with $`u\lt R^2`$.
 
-The inverse function $`\lambda(u)`$ is smooth because $`u_\lambda'<0`$. Differentiating (15) along the curve gives
+The inverse function $`\lambda(u)`$ is smooth because $`u_\lambda'\lt 0`$. Differentiating (15) along the curve gives
 
 ```math
 \begin{aligned}
@@ -341,7 +341,7 @@ $`V_{\mathbf r}(u)>2K^2`$ for every finite $`u`$.
 ### 2.5 Achievability of every boundary point
 
 For any $`u>R^2`$, choose its unique positive parameter $`\lambda(u)`$.
-The graded ladders in [constructions, Section 3](constructions.md#3-graded-ladders-for-a-positive-tradeoff-parameter) are finite for every requested $`0<\varepsilon<1`$, satisfy $`F_\varepsilon\ge1-\varepsilon`$, and obey
+The graded ladders in [constructions, Section 3](constructions.md#3-graded-ladders-for-a-positive-tradeoff-parameter) are finite for every requested $`0\lt \varepsilon\lt 1`$, satisfy $`F_\varepsilon\ge1-\varepsilon`$, and obey
 
 ```math
 \varepsilon n_\varepsilon\longrightarrow u,
@@ -393,9 +393,9 @@ The construction at $`u_0`$ has strict slack in both limiting resources, so it o
 At $`u=R^2`$ and $`v>2RH`$, the uniform construction has the exact bound
 
 ```math
-n_\varepsilon<
+n_\varepsilon\lt
 \frac{R^2}{-\log(1-\varepsilon)}
-<
+\lt
 \frac{R^2}{\varepsilon},
 ```
 
@@ -404,7 +404,7 @@ and its photon limit is $`2RH`$. It therefore also meets (19) eventually.
 Every point of $`\mathcal B_{\mathbf r}`$ is a limit of points with strict slack.
 Conversely, $`\mathcal B_{\mathbf r}`$ is closed by (4) and the continuity of its boundary, and contains $`\mathcal H_{\mathbf r}`$. This proves (20).
 
-In particular, equality at the minimum normalized mode coefficient is attained in (2), including the photon value $`2RH`$. The theorem does not identify which boundary points satisfy both exact finite caps (19) without any slack, nor the exact finite-error optimum over Gaussian protocols.
+In particular, equality at the minimum normalized mode coefficient is attained in (2), including the photon value $`2RH`$. The [finite optimization](finite.md) tests the two caps (19) at each specified error. A statement for all sufficiently small errors at a given boundary point requires control of that whole family.
 
 ## 4. The two individual resource minima
 
@@ -468,7 +468,7 @@ Cauchy–Schwarz on the target intervals gives the strict inequality
 \begin{aligned}
 K^2=
 \left(\sum_j\int_0^{r_j}\sinh x\,dx\right)^2
-<
+\lt
 \left(\sum_jr_j\right)
 \left(\sum_j\int_0^{r_j}\sinh^2x\,dx\right)
 =RH.
@@ -524,7 +524,7 @@ $`v_m=2A_{\lambda_m}C_{\lambda_m}\to2K^2`$.
 
 For each fixed $`m`$, the construction at $`\lambda_m`$ is defined for every requested error and has normalized resource limits $`(u_m,v_m)`$.
 Choose a strictly decreasing sequence $`\eta_m\downarrow0`$ such that, whenever
-$`0<\varepsilon\le\eta_m`$, this construction obeys
+$`0\lt \varepsilon\le\eta_m`$, this construction obeys
 
 ```math
 |\varepsilon n_\varepsilon-u_m|\le\frac1m,
@@ -535,7 +535,7 @@ w(\varepsilon)\ge u_m+1.
 ```
 
 Such thresholds exist by the fixed-parameter limits and the defining limit of
-$`w`$. For $`0<\varepsilon\le\eta_1`$, take the construction at
+$`w`$. For $`0\lt \varepsilon\le\eta_1`$, take the construction at
 $`\lambda_{m(\varepsilon)}`$, where
 $`m(\varepsilon)=\max\{m:\varepsilon\le\eta_m\}`$.
 This index is finite for every positive error and tends to infinity as the error vanishes. The three displayed inequalities imply (26).
