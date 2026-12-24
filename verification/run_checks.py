@@ -8,6 +8,6 @@ if sys.flags.optimize:
 
 here = Path(__file__).resolve().parent
 for name in ("check_geometry.py", "check_ladders.py", "check_tradeoff.py",
-             "check_prescribed_errors.py"):
+             "check_prescribed_errors.py", "check_finite.py"):
     subprocess.run([sys.executable, str(here/name)], cwd=here, check=True)
 print("PASS: all finite scientific checks completed.")

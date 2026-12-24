@@ -2,7 +2,7 @@
 
 A large entangled state can lend entanglement while changing little in state fidelity. For optical Gaussian resources, that statement leaves two practical questions open: how many catalyst modes are needed, and how many photons must those modes initially contain?
 
-The [model and resource theorems](model.md) answer these questions for a known pure Gaussian catalyst, a fixed pure Gaussian target and local Gaussian processing. The error is assessed against the original catalyst and desired target jointly. The main result is a sharp asymptotic tradeoff between catalyst mode count, initial photon inventory and this return error.
+The [model and resource theorems](model.md) answer these questions for a known pure Gaussian catalyst, a fixed pure Gaussian target and local Gaussian processing. The error is assessed against the original catalyst and desired target jointly. The [finite optimization](finite.md) gives the best joint fidelity for any specified mode and photon caps. The [asymptotic tradeoff](tradeoff.md) determines the sharp resource coefficients as the required error vanishes.
 
 For one target pair of squeezing $`r`$, the separate optimal coefficients are
 
@@ -14,7 +14,11 @@ For one target pair of squeezing $`r`$, the separate optimal coefficients are
 
 Here $`n`$ counts entangled catalyst mode pairs and $`E`$ counts photons across both parties. The constructions use exactly $`n`$ physical catalyst modes per party. A finite normalized mode budget imposes a photon coefficient strictly larger than the energy-only infimum.
 
-## How the proof works
+## Why a photon cap can change the design
+
+One ladder per target is enough. Every interior pair contributes to the inventory and each gap contributes to the loss. The [sharp overlap bound](finite.md#the-sharp-gaussian-overlap) and the ordering of squeezings on every measurement branch make the best sorted matching exact. Its paths are the ladders. Under two different photon caps, [the same two targets](finite.md#an-allocation-switch) require different allocations of the same two modes per party.
+
+## How the asymptotic proof works
 
 The [Gaussian geometry](gaussian_geometry.md) controls changes of entanglement squeezings through global state fidelity. It uses a dimension-independent estimate for logarithmic symplectic spectra and the partially transposed covariance of a pure bipartite Gaussian state. It also proves that local Gaussian dressing cannot lower the photon inventory below that of canonical squeezed pairs.
 
@@ -27,6 +31,7 @@ Finally, the [tradeoff analysis](tradeoff.md) proves that every supporting resou
 | Question | Authoritative account |
 |---|---|
 | What is allowed, counted and returned? | [Model and exact statements](model.md) |
+| Which allocation is optimal at finite resources? | [Exact finite optimization](finite.md) |
 | Why does fidelity constrain entanglement squeezings in every local frame? | [Gaussian geometry](gaussian_geometry.md) |
 | Why do measurements and postselection not evade the bound? | [Finite-resource converse](converse.md) |
 | Which prepared catalysts attain the costs? | [Passive constructions](constructions.md) |
@@ -35,4 +40,4 @@ Finally, the [tradeoff analysis](tradeoff.md) proves that every supporting resou
 | Which tools and mechanisms are inherited? | [Related work](../references/related_work.md) |
 | Which calculations can be reproduced? | [Verification guide](../verification/README.md) |
 
-The target may contain any fixed finite list of nonzero Gaussian Schmidt squeezings. The account treats this general case directly, so the one-pair formulas are special cases of the same argument. Exact finite-error optimality and mixed-catalyst borrowing are separate questions; the finite converse and the stated asymptotic frontier are the results established here.
+The target may contain any fixed finite list of nonzero Gaussian Schmidt squeezings. The account treats this general case directly, so the one-pair formulas are special cases of the same argument. The proofs require a pure catalyst. A mixed-catalyst extension would have to account for any extra resources used in a purification.

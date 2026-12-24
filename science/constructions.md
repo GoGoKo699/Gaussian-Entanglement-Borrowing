@@ -64,7 +64,7 @@ F&=\prod_{j=1}^k\prod_{i=0}^{n_j}
        \mathrm{sech}^2\,\Delta_{j,i},\\
 E&=2\sum_{j=1}^k\sum_{i=1}^{n_j}\sinh^2x_{j,i}.
 \end{aligned}}
-\tag{1}
+\quad\mathrm{(1)}
 ```
 
 There is one deterministic branch. The permutations are passive Gaussian unitaries and conserve the actual total photon number exactly. A target in another local Gaussian frame is obtained by applying its specified local Gaussian unitaries to the target slots after the permutations. This preserves the joint fidelity and the initial catalyst inventory; those final frame changes may require active controls.
@@ -95,7 +95,7 @@ $`\tanh t\ge t-t^3/3`$, and then integrate again. Summing over the gaps yields
 \begin{aligned}
 S-\frac{d_{\max}^2S}{6}\le\mathcal L\le S.
 \end{aligned}
-\tag{2}
+\quad\mathrm{(2)}
 ```
 
 Given any requested $`0\lt \varepsilon\lt 1`$, put
@@ -113,7 +113,7 @@ The exact condition $`S\le\ell_\varepsilon`$ guarantees $`F\ge1-\varepsilon`$. T
 \qquad
 \frac{\ell_\varepsilon}{\varepsilon}\longrightarrow1.
 \end{aligned}
-\tag{3}
+\quad\mathrm{(3)}
 ```
 
 All constructions below meet the requested error for every $`\varepsilon`$, rather than only along a selected sequence of errors.
@@ -132,7 +132,7 @@ C_\lambda&=\sum_{j=1}^k\int_0^{r_j}
            =A_\lambda-\lambda B_\lambda,\\
 M_\lambda&=\sqrt{\sinh^2r_*+\lambda}.
 \end{aligned}
-\tag{4}
+\quad\mathrm{(4)}
 ```
 
 Choose a common step parameter $`h>0`$ for all target pairs. Starting from $`x_{j,0}=r_j`$, iterate
@@ -141,7 +141,7 @@ Choose a common step parameter $`h>0`$ for all target pairs. Starting from $`x_{
 \begin{aligned}
 x_{j,i+1}=\max\{0,\;x_{j,i}-h f_\lambda(x_{j,i})\}
 \end{aligned}
-\tag{5}
+\quad\mathrm{(5)}
 ```
 
 until zero is first reached. The positive interior points are the catalyst squeezings. Every full step removes at least $`h\sqrt\lambda`$, so every ladder is finite. All its gaps except the last obey
@@ -160,7 +160,7 @@ hA_\lambda-\frac{h^2}{4}(T+k\lambda)
 \le\frac{hA_\lambda}{1-L_*h/2}.
 }
 \end{aligned}
-\tag{6}
+\quad\mathrm{(6)}
 ```
 
 It also satisfies
@@ -173,7 +173,7 @@ It also satisfies
    +\frac{k h M_\lambda}{\sqrt\lambda},
 }
 \end{aligned}
-\tag{7}
+\quad\mathrm{(7)}
 ```
 
 and
@@ -188,7 +188,7 @@ C_\lambda-hT
 d_{\max}\le hM_\lambda .
 }
 \end{aligned}
-\tag{8}
+\quad\mathrm{(8)}
 ```
 
 These bounds retain their constants at finite $`h`$.
@@ -258,7 +258,7 @@ h_\varepsilon(\lambda)
        {A_\lambda+(L_*/2)\ell_\varepsilon}.
 }
 \end{aligned}
-\tag{9}
+\quad\mathrm{(9)}
 ```
 
 This lies below $`2/L_*`$, and the upper bound in (6) is exactly
@@ -285,7 +285,7 @@ $`\varepsilon/h\to A_\lambda`$. Therefore
 \varepsilon E_\varepsilon&\longrightarrow 2A_\lambda C_\lambda,\\
 \frac{1-F_\varepsilon}{\varepsilon}&\longrightarrow1.
 \end{aligned}}
-\tag{10}
+\quad\mathrm{(10)}
 ```
 
 The common step parameter is essential to the joint normalization. Equation (1) evaluates the global fidelity, whose logarithmic loss is the sum over all $`k`$ blocks.
@@ -307,7 +307,7 @@ Let $`0\lt a\le\lambda\le b\lt \infty`$ and $`0\lt h\le1/L_*`$. Equations (6)–
 0\le S-\mathcal L
 &\le\frac{M_b^2A_b}{3}h^3.
 \end{aligned}
-\tag{11}
+\quad\mathrm{(11)}
 ```
 
 For the requested-error choice (9),
@@ -321,7 +321,7 @@ For the requested-error choice (9),
 h_\varepsilon(\lambda)
 \le\frac{\varepsilon}{(1-\varepsilon)A_a}.
 \end{aligned}
-\tag{12}
+\quad\mathrm{(12)}
 ```
 
 The functions $`A_\lambda,B_\lambda,C_\lambda`$ are bounded on $`[a,b]`$.
@@ -340,7 +340,7 @@ m_j=\left\lceil\frac{r_j}{\delta}\right\rceil,
 x_{j,i}=r_j\left(1-\frac{i}{m_j}\right),
 \quad 0\le i\le m_j.
 \end{aligned}
-\tag{13}
+\quad\mathrm{(13)}
 ```
 
 The block has $`n_j=m_j-1`$ catalyst pairs and gap size
@@ -354,7 +354,7 @@ S=\sum_j\frac{r_j^2}{m_j}
 F=\prod_j\mathrm{sech}^{\,2m_j}(r_j/m_j)
 \ge1-\varepsilon.
 \end{aligned}
-\tag{14}
+\quad\mathrm{(14)}
 ```
 
 The integer rounding obeys
@@ -366,7 +366,7 @@ The integer rounding obeys
 \lt \frac{R^2}{\ell_\varepsilon}
 \lt \frac{R^2}{\varepsilon}.
 \end{aligned}
-\tag{15}
+\quad\mathrm{(15)}
 ```
 
 For $`H_j=\int_0^{r_j}\sinh^2x\,dx`$ and
@@ -378,7 +378,7 @@ $`J=\sum_j H_j/r_j`$, the left and right Riemann sums for the increasing functio
 \le\frac E2
 \le\frac{H}{\delta}+J.
 \end{aligned}
-\tag{16}
+\quad\mathrm{(16)}
 ```
 
 To see the upper bound, use
@@ -394,7 +394,7 @@ Combining (3), (15), and (16) proves
 \varepsilon E_\varepsilon\longrightarrow2RH.
 }
 \end{aligned}
-\tag{17}
+\quad\mathrm{(17)}
 ```
 
 In particular, the minimum normalized mode coefficient is attained, including equality at the endpoint. Equation (15) also supplies an exact finite mode cap for this construction. The energy coefficient in (17) is the value at this endpoint of the asymptotic frontier.
@@ -410,7 +410,7 @@ z_j(t)=2\mathrm{artanh}
 \qquad
 \frac{dz_j}{dt}=-\sinh z_j.
 \end{aligned}
-\tag{18}
+\quad\mathrm{(18)}
 ```
 
 Set $`x_{j,i}=z_j(ih)`$. Stop at the first nonnegative integer $`n_j`$ with
@@ -426,7 +426,7 @@ The exact bounds are
 \le hK+kh^2,
 }
 \end{aligned}
-\tag{19}
+\quad\mathrm{(19)}
 ```
 
 and
@@ -439,7 +439,7 @@ K-k(\cosh h-1)-hT
 \le K.
 }
 \end{aligned}
-\tag{20}
+\quad\mathrm{(20)}
 ```
 
 **Proof.** On a full time interval of length $`h`$, Cauchy–Schwarz gives
@@ -478,7 +478,7 @@ h_\varepsilon
        {K+\sqrt{K^2+4k\ell_\varepsilon}}.
 }
 \end{aligned}
-\tag{21}
+\quad\mathrm{(21)}
 ```
 
 Then (19) gives $`F_\varepsilon\ge1-\varepsilon`$. Equation (20) supplies the finite energy bound
@@ -490,7 +490,7 @@ E_\varepsilon
 \frac{K\left(K+\sqrt{K^2+4k\ell_\varepsilon}\right)}
      {\ell_\varepsilon}.
 \end{aligned}
-\tag{22}
+\quad\mathrm{(22)}
 ```
 
 As $`\varepsilon\downarrow0`$, equations (3), (19)–(21) give
@@ -505,7 +505,7 @@ In particular,
 \varepsilon E_\varepsilon\longrightarrow2K^2.
 }
 \end{aligned}
-\tag{23}
+\quad\mathrm{(23)}
 ```
 
 The mode count can be read directly from (18). For $`h\lt \min_jr_j`$, define
@@ -522,7 +522,7 @@ Then $`n_j=\lceil\tau_j(h)/h\rceil`$ and
 \sum_j\tau_j(h)\le hn
 \lt \sum_j\tau_j(h)+kh.
 \end{aligned}
-\tag{24}
+\quad\mathrm{(24)}
 ```
 
 Because $`\tanh(h/2)/(h/2)\to1`$, the sum in (24), divided by
@@ -537,7 +537,7 @@ $`\log(1/h)`$, tends to $`k`$. Thus this explicit family has
 \varepsilon n_\varepsilon\longrightarrow\infty.
 }
 \end{aligned}
-\tag{25}
+\quad\mathrm{(25)}
 ```
 
 The logarithm describes this particular construction. The tradeoff theorem proves that a divergent normalized mode count is necessary for the optimal photon coefficient, and that any prescribed divergent overhead can be accommodated by a slower diagonal choice of positive-parameter ladders.

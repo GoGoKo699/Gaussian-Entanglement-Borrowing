@@ -2,11 +2,31 @@
 
 How many optical modes and photons must a pure Gaussian catalyst contain to lend a fixed amount of entanglement while being returned almost unchanged?
 
-This repository establishes a finite resource bound and the complete asymptotic tradeoff for this task. Both the catalyst mode count and its initial total photon inventory must diverge as the joint return error vanishes. Prepared ladders of two-mode squeezed states attain the sharp coefficients through passive local mode permutations.
+With a fixed number of modes and a fixed initial photon budget, the best squared joint fidelity can be found by optimizing a finite set of squeezing ladders. Both parties can attain it by permuting modes locally in canonical Gaussian frames. Even postselecting a rare measurement outcome cannot improve the optimum.
 
 ## Question and main results
 
 Alice and Bob begin with a known pure Gaussian catalyst and local vacuum target modes. They use local Gaussian processing to approximate the product of the **original catalyst and a prescribed pure Gaussian target**. The squared joint fidelity is at least $`1-\varepsilon`$; this single condition includes catalyst return, target preparation and decoupling.
+
+### Which target should get the available modes?
+
+Take two target pairs with squeezings $`\log 8`$ and $`\log 2`$, and allow two entangled catalyst pairs. The initial photon cap counts both parties. [The finite-budget theorem](science/finite.md) gives the following change in optimal design.
+
+| Initial mean photon cap | Optimal use of the two catalyst pairs | Joint fidelity |
+|---|---|---|
+| $`261/32`$ | Both on the stronger target | Exactly $`(4/5)^8=0.16777216`$ |
+| $`225/6272`$ | One on each target | Above 0.05132, while either unsplit design gives at most 0.050176 |
+
+For each allocation, choose descending squeezing levels from each target to vacuum. Every interior level $`x`$ costs $`2\sinh^2 x`$ photons. Every gap $`d`$ adds $`2\log\cosh d`$ to the negative log fidelity. Minimize this convex loss for each allocation and choose the smallest value. Prepare the interior pairs and cyclically shift each ladder by one slot. The [proof and examples](science/finite.md#an-allocation-switch) explain why this search covers all allowed protocols.
+
+With just one target of squeezing $`r`$ and at most $`N`$ catalyst pairs, removing the photon cap gives the exact answer
+
+```math
+F_*(N,\infty)=\mathrm{sech}^{2(N+1)}
+\left(\frac{r}{N+1}\right).
+```
+
+### How the costs grow at high accuracy
 
 Let $`n`$ count the catalyst's nonzero Gaussian Schmidt pairs, and let $`E`$ count its initial mean photons across both parties. The optimal constructions use exactly $`n`$ physical catalyst modes per party. For a fixed target with $`k\ge1`$ nonzero squeezings $`r_1,\ldots,r_k>0`$, define
 
@@ -49,6 +69,7 @@ For one target pair of squeezing $`r`$, the individual coefficients are $`r^2`$ 
 | What is the scientific argument? | [Scientific overview](science/README.md) |
 | How can I learn the ideas in order? | [Learning route](learning/README.md), [Weedbrook bridge](learning/anchor.md), and [30 milestones](learning/milestones.md) |
 | What is allowed, charged and returned? | [Model and theorem statements](science/model.md) |
+| What is optimal for a given inventory? | [Exact finite optimization](science/finite.md) and [numerical checks](verification/check_finite.py) |
 | Why can no allowed Gaussian protocol beat the bound? | [Gaussian geometry](science/gaussian_geometry.md), then [finite-resource converse](science/converse.md) |
 | How are the optimal catalysts built? | [Passive constructions](science/constructions.md) |
 | How do mode and photon budgets interact? | [Complete asymptotic tradeoff](science/tradeoff.md) |
@@ -56,7 +77,7 @@ For one target pair of squeezing $`r`$, the individual coefficients are $`r^2`$ 
 | What is inherited from earlier work? | [Related work](references/related_work.md) and [bibliography](references/references.bib) |
 | How can the calculations be reproduced? | [Verification guide](verification/README.md) |
 
-The proof first controls entanglement-squeezing displacement by global fidelity. Componentwise Gaussian squeezing monotonicity then bounds every refined measurement branch, including branches contributing to rare success events. A weighted integral inequality gives the resource constraints. Cyclically shifting graded squeezing ladders saturates every asymptotic supporting bound.
+For the exact finite result, a determinant bound yields the optimal overlap of two Gaussian Schmidt lists. The asymptotic proof uses a bound on the squared displacement of the lists. Componentwise Gaussian squeezing monotonicity then bounds every refined measurement branch, including branches contributing to rare success events. A weighted integral inequality gives the resource constraints. Cyclically shifting graded squeezing ladders saturates every asymptotic supporting bound.
 
 ## Learning the project
 
@@ -70,7 +91,7 @@ The catalyst is pure Gaussian and the target is a fixed finite pure Gaussian sta
 
 The photon resource is the **initial catalyst inventory** at a common fixed oscillator frequency. It includes initial local squeezing and displacement. It does not charge catalyst preparation complexity or local control work. For canonical targets, the attaining permutations conserve actual photons exactly.
 
-The account establishes a finite converse and a sharp asymptotic frontier. It does not establish the exact finite-error optimum, a mixed-catalyst theorem or a bound under arbitrary non-Gaussian processing. [Explicit non-Gaussian embeddings](science/interpretation.md#6-why-the-gaussian-model-matters) show why the Gaussian restrictions affect the resource laws.
+The exact finite optimization and the small-error frontier both rely on catalyst purity and Gaussian operations. Mixed catalysts and general non-Gaussian controls remain outside the theorem. [Explicit non-Gaussian embeddings](science/interpretation.md#6-why-the-gaussian-model-matters) show why the Gaussian restrictions affect the resource laws.
 
 ## Reproduction
 
@@ -82,7 +103,7 @@ python verification/run_checks.py
 python verification/plot_tradeoff.py
 ```
 
-The suite challenges the geometric constants, finite resource inequalities, prescribed-error constructions and multimode tradeoff formulas. It writes the documented JSON records and finishes with `PASS: all finite scientific checks completed.` The figure is generated from the analytical boundary. Finite numerical checks support the implementations and normalizations; the proofs in `science/` establish the general results.
+The suite checks the finite allocation switch, covariance overlaps, sorted matching, the geometric constants, finite resource inequalities, prescribed-error constructions and multimode tradeoff formulas. It writes the documented JSON records and finishes with `PASS: all finite scientific checks completed.` The figure is generated from the analytical boundary. Finite numerical checks support the implementations and normalizations; the proofs in `science/` establish the general results.
 
 ## Purpose and contact
 
