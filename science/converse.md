@@ -12,7 +12,7 @@ q_\varepsilon
 \qquad\text{for every }\lambda\ge0,
 }
 \end{aligned}
-\tag{C1}
+\quad\mathrm{(C1)}
 ```
 where
 ```math
@@ -25,7 +25,7 @@ T&=\sum_{j=1}^k\sinh^2r_j,
 A_\lambda
 &=\sum_{j=1}^k\int_0^{r_j}\sqrt{\sinh^2x+\lambda}\,dx.
 \end{aligned}
-\tag{C2}
+\quad\mathrm{(C2)}
 ```
 The proof does not assume that a protocol is a passive permutation or that its retained output is pure.
 
@@ -55,7 +55,7 @@ For a normalized retained output $`\rho`$, including a success-conditioned outpu
 \begin{aligned}
 F=\langle\Xi|\rho|\Xi\rangle.
 \end{aligned}
-\tag{C3}
+\quad\mathrm{(C3)}
 ```
 This is squared fidelity, and it requires joint return and decoupling of the catalyst and target. It is not merely a condition on either marginal.
 
@@ -69,7 +69,7 @@ The [photon minimum theorem](gaussian_geometry.md) gives
 \begin{aligned}
 \frac E2\ge\sum_{i=1}^n\sinh^2a_i.
 \end{aligned}
-\tag{C4}
+\quad\mathrm{(C4)}
 ```
 It includes arbitrary initial displacement, local squeezing, and local mode mixing.
 
@@ -82,7 +82,7 @@ Define two vectors of length $`n+k`$:
 \mathbf t&=\mathrm{sort}_{\downarrow}
 (a_1,\ldots,a_n,r_1,\ldots,r_k).
 \end{aligned}
-\tag{C5}
+\quad\mathrm{(C5)}
 ```
 The input and desired output Gaussian Schmidt vectors are respectively $`\mathbf s`$ and $`\mathbf t`$, apart from common trailing zeros. Since (C5) replaces zeros by nonnegative entries,
 ```math
@@ -90,7 +90,7 @@ The input and desired output Gaussian Schmidt vectors are respectively $`\mathbf
 t_i\ge s_i
 \qquad\text{for all }i.
 \end{aligned}
-\tag{C6}
+\quad\mathrm{(C6)}
 ```
 For example, (C6) follows by comparing the number of entries above each threshold in the two lists.
 
@@ -100,14 +100,14 @@ The squared insertion displacement is
 D(\mathbf a;\mathbf r)
 =\sum_{i=1}^{n+k}(t_i-s_i)^2.
 \end{aligned}
-\tag{C7}
+\quad\mathrm{(C7)}
 ```
 This number is unchanged by adding common trailing zeros. It is strictly positive for a nonzero target and a finite catalyst, since
 ```math
 \begin{aligned}
 \sum_i(t_i-s_i)=\sum_{j=1}^k r_j>0.
 \end{aligned}
-\tag{C8}
+\quad\mathrm{(C8)}
 ```
 
 ## 2. Physical Gaussian instruments and branch refinement
@@ -158,7 +158,7 @@ Along almost every complete fine record of a finite protocol, the nonnegative Ga
 b_i\le s_i
 \quad\text{for every }i,
 \end{aligned}
-\tag{C9}
+\quad\mathrm{(C9)}
 ```
 where additional physical output slots are included as common trailing zeros.
 
@@ -169,7 +169,7 @@ Consider a rank-one Gaussian measurement at Alice after any chosen local dilatio
 \begin{aligned}
 B_y=B-C^T(M+W)^{-1}C\le B.
 \end{aligned}
-\tag{C10}
+\quad\mathrm{(C10)}
 ```
 The result is independent of the current outcome $`y`$ except for first moments. Formula (C10) is the conditional Gaussian Schur complement, obtained by multiplying the joint Gaussian Wigner density by the Gaussian measurement effect and completing the square; see also [Adesso, Ragy and Lee, Sec. 3.4, Eq. (97)](https://arxiv.org/pdf/1401.4679).
 
@@ -178,7 +178,7 @@ For a measurement of commuting quadratures, let $`M_q`$ be the covariance of jus
 \begin{aligned}
 B_y=B-C_q^T M_q^{-1}C_q\le B.
 \end{aligned}
-\tag{C11}
+\quad\mathrm{(C11)}
 ```
 The premeasurement state has finite positive covariance, so the measured principal covariance $`M_q`$ is positive definite. This proves the needed inequality directly for the homodyne instrument as well.
 
@@ -203,14 +203,14 @@ For every finite protocol in the stated class, every positive-probability succes
 F\le\mathrm{sech}\,\!\left(\sqrt{2D(\mathbf a;\mathbf r)}\right).
 }
 \end{aligned}
-\tag{C12}
+\quad\mathrm{(C12)}
 ```
 Consequently, if $`F\ge1-\varepsilon`$, then
 ```math
 \begin{aligned}
 D(\mathbf a;\mathbf r)\le q_\varepsilon.
 \end{aligned}
-\tag{C13}
+\quad\mathrm{(C13)}
 ```
 
 **Proof for a fine branch.** Let $`|\psi_\omega\rangle`$ be a retained pure Gaussian fine branch, with squeezing vector $`\mathbf b_\omega`$. By (C6) and (C9),
@@ -224,7 +224,7 @@ All entries beyond those in (C5) are common zeros. Therefore
 \ge\|\mathbf t-\mathbf s\|_2^2
 =D(\mathbf a;\mathbf r).
 \end{aligned}
-\tag{C14}
+\quad\mathrm{(C14)}
 ```
 The [pure Gaussian fidelity bound](gaussian_geometry.md) gives
 ```math
@@ -234,7 +234,7 @@ The [pure Gaussian fidelity bound](gaussian_geometry.md) gives
 \!\left(\sqrt2\,\|\mathbf t-\mathbf b_\omega\|_2\right)
 \le\mathrm{sech}\,\!\left(\sqrt{2D(\mathbf a;\mathbf r)}\right).
 \end{aligned}
-\tag{C15}
+\quad\mathrm{(C15)}
 ```
 Both $`|C\rangle`$ and the fine branch may have arbitrary local Gaussian dressing and displacement: these were already included in the geometric bound.
 
@@ -281,7 +281,7 @@ A_\lambda^2
 D(\mathbf a;\mathbf r)
 \left[\frac E2+T+\lambda(n+k)\right].
 \end{aligned}
-\tag{C16}
+\quad\mathrm{(C16)}
 ```
 Combining with (C13) proves (C1).
 
@@ -302,7 +302,7 @@ Set $`\Delta_i=t_i-s_i\ge0`$. Because the two lists in (C5) differ by replacing 
 &=\sum_{j=1}^kG_\lambda(r_j)\\
 &=A_\lambda.
 \end{aligned}
-\tag{C17}
+\quad\mathrm{(C17)}
 ```
 There is no disjointness assumption on these intervals; overlaps are counted with their natural multiplicity. This is why the same argument handles an arbitrary fixed finite target list.
 
@@ -315,7 +315,7 @@ A_\lambda
 \left(\sum_i\Delta_i^2\right)^{1/2}
 \left(\sum_i f_\lambda(t_i)^2\right)^{1/2}.
 \end{aligned}
-\tag{C18}
+\quad\mathrm{(C18)}
 ```
 The first factor squared is $`D`$. For the second,
 ```math
@@ -326,7 +326,7 @@ The first factor squared is $`D`$. For the second,
 +\sum_{j=1}^k\sinh^2r_j+\lambda(n+k)\\
 &\le \frac E2+T+\lambda(n+k),
 \end{aligned}
-\tag{C19}
+\quad\mathrm{(C19)}
 ```
 where the final inequality is (C4). Squaring (C18) yields (C16). ∎
 
@@ -354,7 +354,7 @@ Hence any output with squared joint fidelity at least $`1-\varepsilon`$ obeys
 \begin{aligned}
 n\ge\frac{R^2}{q_\varepsilon}-k.
 \end{aligned}
-\tag{C20}
+\quad\mathrm{(C20)}
 ```
 The same bound applies to the physical catalyst mode count at either party, since it is no smaller than $`n`$. Equivalently, (C20) is the $`\lambda\to\infty`$ projection of (C1), using
 $`A_\lambda/\sqrt\lambda\to R`$.
@@ -364,7 +364,7 @@ At $`\lambda=0`$, (C1) gives
 \begin{aligned}
 E\ge\frac{2K^2}{q_\varepsilon}-2T.
 \end{aligned}
-\tag{C21}
+\quad\mathrm{(C21)}
 ```
 When either displayed lower bound is negative, the nonnegativity of the resource gives the stronger statement.
 
@@ -379,7 +379,7 @@ Thus every feasible resource family satisfies
 \liminf_{\varepsilon\downarrow0}\varepsilon E
 \ge2K^2.
 \end{aligned}
-\tag{C22}
+\quad\mathrm{(C22)}
 ```
 For one target pair these coefficients are $`r^2`$ and $`2(\cosh r-1)^2`$. For several target pairs, the coefficients involve the squares of the **sums**, as shown in (C22).
 
@@ -391,7 +391,7 @@ must satisfy
 \frac v2+\lambda u\ge A_\lambda^2
 \qquad\text{for every fixed }\lambda\ge0.
 \end{aligned}
-\tag{C23}
+\quad\mathrm{(C23)}
 ```
 These are necessary bounds. The [construction chapter](constructions.md) and [tradeoff theorem](tradeoff.md) establish the matching small-error statements. The [finite optimization](finite.md) instead retains every gap in a product bound and attains the optimum for the specified caps.
 

@@ -8,7 +8,7 @@ The central estimate is
 \|\mathbf a-\mathbf b\|_2^2
 &\le \frac12\mathrm{arcosh}^2\!\left(\frac1{F(\psi,\phi)}\right),
 \end{aligned}
-\tag{G1}
+\quad\mathrm{(G1)}
 ```
 where $`\mathbf a`$ and $`\mathbf b`$ are the sorted Gaussian Schmidt squeezing vectors of arbitrary pure bipartite Gaussian states on the same modes. Local squeezing, displacement, mode mixing, and degeneracies are all allowed.
 
@@ -53,14 +53,14 @@ Define the affine-invariant positive-matrix distance
 \delta(A,B)
 &=\left\|\log\!\left(A^{-1/2}BA^{-1/2}\right)\right\|_F.
 \end{aligned}
-\tag{G2}
+\quad\mathrm{(G2)}
 ```
 It is invariant under every invertible real congruence:
 ```math
 \begin{aligned}
 \delta(L^TAL,L^TBL)&=\delta(A,B).
 \end{aligned}
-\tag{G3}
+\quad\mathrm{(G3)}
 ```
 Indeed, the square of (G2) is the sum of the squared logarithms of the eigenvalues of $`A^{-1}B`$, and those eigenvalues are unchanged by the congruence. The corresponding tangent norm is
 ```math
@@ -69,7 +69,7 @@ Indeed, the square of (G2) is the sum of the squared logarithms of the eigenvalu
 &=\mathrm{Tr}(A^{-1}XA^{-1}X)\\
 &=\|A^{-1/2}XA^{-1/2}\|_F^2,
 \end{aligned}
-\tag{G4}
+\quad\mathrm{(G4)}
 ```
 which is likewise invariant under simultaneous congruence of $`A`$ and $`X`$.
 
@@ -83,7 +83,7 @@ which is likewise invariant under simultaneous congruence of $`A`$ and $`X`$.
 \le \frac{\delta(A,B)}{\sqrt2}.
 }
 \end{aligned}
-\tag{G5}
+\quad\mathrm{(G5)}
 ```
 Equivalently, the extended symplectic spectrum that repeats each eigenvalue twice is 1-Lipschitz for $`\delta`$. The constant is independent of the number of modes.
 
@@ -96,7 +96,7 @@ S^T A(t_0)S&=D,\\
 X&=S^T A'(t_0)S,\\
 G&=D^{-1/2}XD^{-1/2}.
 \end{aligned}
-\tag{G6}
+\quad\mathrm{(G6)}
 ```
 By (G4), the squared speed of the path at this time is $`\|G\|_F^2`$. No derivative of a moving Williamson basis is being taken.
 
@@ -115,7 +115,7 @@ The first-order changes of the $`\ell`$ logarithmic symplectic eigenvalues in th
 H_\nu
 &=\frac{Q+P}{2}+\frac{i(C^T-C)}2.
 \end{aligned}
-\tag{G7}
+\quad\mathrm{(G7)}
 ```
 
 Here is the compression calculation, including its normalization. In the Williamson coordinates, let
@@ -163,7 +163,7 @@ The squared Euclidean norm of the logarithmic derivative vector in this block is
 &\le \frac12\bigl(\|Q\|_F^2+\|P\|_F^2\bigr)+\|C\|_F^2\\
 &=\frac12\|G_\nu\|_F^2.
 \end{aligned}
-\tag{G8}
+\quad\mathrm{(G8)}
 ```
 Summing over the distinct Williamson blocks and retaining the nonnegative contribution of all cross-block entries gives
 ```math
@@ -171,7 +171,7 @@ Summing over the distinct Williamson blocks and retaining the nonnegative contri
 \left\|\frac{d}{dt}\log\boldsymbol\nu(A(t))\right\|_2^2
 &\le \frac12\|A'(t)\|_{A(t)}^2
 \end{aligned}
-\tag{G9}
+\quad\mathrm{(G9)}
 ```
 at almost every time.
 
@@ -204,7 +204,7 @@ The constant is attained, for example, by $`A=aI_{2m}`$ and $`B=bI_{2m}`$: the l
 \nu_i(A)&\le\nu_i(B)
 \quad\text{for every }i
 \end{aligned}
-\tag{G10}
+\quad\mathrm{(G10)}
 ```
 in a common sorted order.
 
@@ -223,7 +223,7 @@ A finite-mode pure Gaussian covariance obeys
 \begin{aligned}
 VJV&=\frac J4.
 \end{aligned}
-\tag{G11}
+\quad\mathrm{(G11)}
 ```
 Equivalently, $`2V`$ is a positive symplectic matrix. Displacements affect neither this condition nor bipartite entanglement.
 
@@ -233,7 +233,7 @@ Every pure bipartite Gaussian state is equivalent, under local Gaussian unitarie
 |a\rangle
 &=\mathrm{sech}\,a\sum_{j=0}^{\infty}(\tanh a)^j|j,j\rangle.
 \end{aligned}
-\tag{G12}
+\quad\mathrm{(G12)}
 ```
 For one pair, in the order of Alice's quadratures followed by Bob's,
 ```math
@@ -245,7 +245,7 @@ V_a&=\frac12
 \end{pmatrix},\\
 Z&=\mathrm{diag}(1,-1).
 \end{aligned}
-\tag{G13}
+\quad\mathrm{(G13)}
 ```
 This normal form is the Gaussian Schmidt decomposition; see [Giedke, Eisert, Cirac and Plenio, Lemma 1](https://arxiv.org/pdf/quant-ph/0301038). Their squeezing variable is twice the one in (G12).
 
@@ -278,7 +278,7 @@ Thus the symplectic spectrum of $`V^\Gamma`$ is
 \begin{aligned}
 &\left\{\frac12e^{2a_i},\frac12e^{-2a_i}\right\}_i,
 \end{aligned}
-\tag{G14}
+\quad\mathrm{(G14)}
 ```
 together with $`1/2`$ for any unpaired local vacuum modes.
 
@@ -299,7 +299,7 @@ F(\psi,\phi)
 \sqrt{\det(V+W)}
 }.
 \end{aligned}
-\tag{G15}
+\quad\mathrm{(G15)}
 ```
 One way to obtain (G15) is to use
 $`\mathrm{Tr}(\rho\sigma)=(2\pi)^m\int W_\rho(z)W_\sigma(z)\,dz`$,
@@ -318,7 +318,7 @@ The metric and the centered overlap are therefore
 \delta(V,W)^2&=8\sum_{j=1}^m\kappa_j^2,\\
 F_0&=\prod_{j=1}^m\mathrm{sech}\,\kappa_j.
 \end{aligned}
-\tag{G16}
+\quad\mathrm{(G16)}
 ```
 Here $`F_0`$ is (G15) with relative displacement zero. In particular, $`F\le F_0`$. The global congruence is used only to evaluate the metric and overlap, both invariant under applying the same Gaussian unitary to the two states. It is not used to identify the bipartite entanglement of the transformed states.
 
@@ -332,7 +332,7 @@ F(\psi,\phi)
 \le \mathrm{sech}\!\left(\sqrt2\,\|\mathbf a-\mathbf b\|_2\right).
 }
 \end{aligned}
-\tag{G17}
+\quad\mathrm{(G17)}
 ```
 
 **Proof.** By (G14), the positive and negative logarithmic branches of the partially transposed symplectic spectra give
@@ -348,7 +348,7 @@ The constant shift $`-\log2`$ and all extra local vacuum eigenvalues cancel. Sin
 &\le\frac{\delta(V,W)^2}{16}
 =\frac12\sum_j\kappa_j^2.
 \end{aligned}
-\tag{G18}
+\quad\mathrm{(G18)}
 ```
 
 For $`x\ge0`$, the function $`g(x)=\log\cosh\sqrt x`$ is concave and satisfies $`g(0)=0`$. To verify concavity, note that
@@ -373,7 +373,7 @@ q_\varepsilon
 &=\frac12\mathrm{arcosh}^2\!\left(\frac1{1-\varepsilon}\right)\\
 &=\varepsilon+\frac56\varepsilon^2+O(\varepsilon^3).
 \end{aligned}
-\tag{G19}
+\quad\mathrm{(G19)}
 ```
 Thus squared fidelity at least $`1-\varepsilon`$ implies squared entanglement-vector distance at most $`q_\varepsilon`$.
 
@@ -394,7 +394,7 @@ Here the annihilation operators in the sum label physical modes; their label is 
 E\ge 2\sum_{i=1}^n\sinh^2a_i.
 }
 \end{aligned}
-\tag{G20}
+\quad\mathrm{(G20)}
 ```
 Equality is attained by the centered tensor product of the corresponding TMSVs, with any additional physical modes in vacuum.
 
@@ -416,7 +416,7 @@ Consequently,
 &=\sum_i\mu_i(\|u_i\|^2+\|v_i\|^2)\\
 &\ge2\sum_i\mu_i.
 \end{aligned}
-\tag{G21}
+\quad\mathrm{(G21)}
 ```
 If Alice has $`N_A`$ physical modes, her photon count is
 ```math
