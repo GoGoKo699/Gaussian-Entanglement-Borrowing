@@ -12,7 +12,7 @@ For one target pair of squeezing $`r`$, the separate optimal coefficients are
 \varepsilon E_{\rm opt}\longrightarrow2(\cosh r-1)^2.
 ```
 
-Here $`n`$` counts entangled catalyst mode pairs and `$`E`$` counts photons across both parties. The constructions use exactly `$`n`$ physical catalyst modes per party. A finite normalized mode budget imposes a photon coefficient strictly larger than the energy-only infimum.
+Here $`n`$ counts entangled catalyst mode pairs and $`E`$ counts photons across both parties. The constructions use exactly $`n`$ physical catalyst modes per party. A finite normalized mode budget imposes a photon coefficient strictly larger than the energy-only infimum.
 
 ## Why a photon cap can change the design
 
