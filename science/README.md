@@ -12,7 +12,7 @@ For one target pair of squeezing $`r`$, the separate optimal coefficients are
 \varepsilon E_{\rm opt}\longrightarrow2(\cosh r-1)^2.
 ```
 
-Here $`n`$ counts entangled catalyst mode pairs and $`E`$ counts photons across both parties. The constructions use exactly $`n`$ physical catalyst modes per party. A finite normalized mode budget imposes a photon coefficient strictly larger than the energy-only infimum.
+Here $`n`$` counts entangled catalyst mode pairs and `$`E`$` counts photons across both parties. The constructions use exactly `$`n`$ physical catalyst modes per party. A finite normalized mode budget imposes a photon coefficient strictly larger than the energy-only infimum.
 
 ## Why a photon cap can change the design
 
@@ -44,4 +44,4 @@ The target may contain any fixed finite list of nonzero Gaussian Schmidt squeezi
 
 ## A catalyst prepared before the request
 
-Allow at most $K$ target pairs with total squeezing at most $R$. Here $K$ counts pairs, independently of the photon notation above. With unrestricted photons, preparing one catalyst for every request raises the sharp mode coefficient from $R^2$ to $R^2\sum_{j=1}^K(2j-1)^{-1}$. For two possible pairs the increase is one third. The asymptotic holds for fixed $K,R$ as joint infidelity tends to zero. [Derivation and checks](universal.md)
+Allow at most $`K`$ target pairs with total squeezing at most $`R`$. Here $`K`$ counts pairs, independently of the photon notation above. With unrestricted photons, preparing one catalyst for every request raises the sharp mode coefficient from $`R^2`$ to $`R^2\sum_{j=1}^K(2j-1)^{-1}`$. For two possible pairs the increase is one third. The asymptotic holds for fixed $`K,R`$ as joint infidelity tends to zero. [Derivation and checks](universal.md)
