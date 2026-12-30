@@ -28,3 +28,7 @@ The catalyst is pure Gaussian. The target list stays fixed as epsilon tends to z
 At fixed caps, minimize twice the sum of log cosh of all gaps over descending ladders, one per target. Each interior level x costs one pair and 2 sinh^2(x) initial photons. The optimal fidelity equals exp of minus this minimum. The integral inequality in science/converse.md supplies a separate necessary estimate for asymptotic budgets. Public non-Gaussian comparisons relax both the catalyst and control assumptions.
 
 Use the topic files as authoritative proofs. Numerical records verify finite formulas and implementations; they do not substitute for proofs.
+
+## A catalyst prepared before the request
+
+[Scientific result](science/universal.md) — Allow at most $K$ target pairs with total squeezing at most $R$. Here $K$ counts pairs, independently of the photon notation above. With unrestricted photons, preparing one catalyst for every request raises the sharp mode coefficient from $R^2$ to $R^2\sum_{j=1}^K(2j-1)^{-1}$. For two possible pairs the increase is one third. The asymptotic holds for fixed $K,R$ as joint infidelity tends to zero. [Numerical check](verification/check_universal.py).

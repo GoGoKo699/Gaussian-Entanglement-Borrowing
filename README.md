@@ -62,6 +62,10 @@ For one target pair of squeezing $`r`$, the individual coefficients are $`r^2`$ 
 
 ![Asymptotic catalyst mode and photon budget boundary for one target with squeezing r equal to one](verification/tradeoff.svg)
 
+## A catalyst prepared before the request
+
+Allow at most $K$ target pairs with total squeezing at most $R$. Here $K$ counts pairs, independently of the photon notation above. With unrestricted photons, preparing one catalyst for every request raises the sharp mode coefficient from $R^2$ to $R^2\sum_{j=1}^K(2j-1)^{-1}$. For two possible pairs the increase is one third. The asymptotic holds for fixed $K,R$ as joint infidelity tends to zero. [Derivation and checks](science/universal.md)
+
 ## Reading routes
 
 | Reader's question | Start here |
@@ -112,4 +116,3 @@ This repository serves as a record of the work and a guide for the author’s se
 ## License
 
 [MIT License](LICENSE).
-
