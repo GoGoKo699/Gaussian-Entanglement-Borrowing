@@ -41,3 +41,7 @@ Finally, the [tradeoff analysis](tradeoff.md) proves that every supporting resou
 | Which calculations can be reproduced? | [Verification guide](../verification/README.md) |
 
 The target may contain any fixed finite list of nonzero Gaussian Schmidt squeezings. The account treats this general case directly, so the one-pair formulas are special cases of the same argument. The proofs require a pure catalyst. A mixed-catalyst extension would have to account for any extra resources used in a purification.
+
+## A catalyst prepared before the request
+
+Allow at most $K$ target pairs with total squeezing at most $R$. Here $K$ counts pairs, independently of the photon notation above. With unrestricted photons, preparing one catalyst for every request raises the sharp mode coefficient from $R^2$ to $R^2\sum_{j=1}^K(2j-1)^{-1}$. For two possible pairs the increase is one third. The asymptotic holds for fixed $K,R$ as joint infidelity tends to zero. [Derivation and checks](universal.md)

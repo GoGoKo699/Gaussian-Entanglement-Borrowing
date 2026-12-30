@@ -388,3 +388,4 @@ Here $`T=\sum_j\sinh^2r_j`$ is the target's canonical photon inventory on one si
 
 [W]: https://arxiv.org/pdf/1110.3234v1
 
+**Further synthesis.** Design one catalyst for all requests of up to two pairs. Compare the half-interval densities and calculate the losses at both equal-request vertices. Explain why convexity must be tested in the ordered squeeze coordinates. [Derivation](../science/universal.md)
